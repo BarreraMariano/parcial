@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Food Store</title>
+</head>
+
+<body>
+  
+  <h1>Food Store</h1>
+  <input type="text" id="search" placeholder="Buscar producto..."/>
+  
+  <select id="categoriaFilter">
+    <option value="Todos">Todos</option>
+    <option value="Comida">Comida</option>
+    <option value="Bebida">Bebida</option>
+  </select>
+
+
+  <br><br>
+
+  <a href="../cart/cart.html">
+    <button>Ver carrito</button>
+  </a>
+
+  <hr>
+  <div id="productos"></div>
+  <script type="module" src="./home.ts"></script>
+
+</body>
+</html>
